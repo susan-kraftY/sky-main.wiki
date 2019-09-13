@@ -5,7 +5,8 @@ This Wiki has my a few pieces from my own archive and advice about tech pubs. It
 
 
 
-This is a solid tech pubs 5-step rules article inspired by my experience, Planio, and Joanne Hackos.
+This section is inspired by a tech pubs 5-step rules article in Planio and fortified by my experience and Joanne Hackos classic tech pubs management book.
+
 1. Do initial research and write a _Documentation Plan_ <br>
 8-pg/day for and *update*, 2-pg/day for *rewrite*, and 7-hours per page for a *new* technical doc according to Joanne Hackos [(A reference to Hackos is buried in the tech doc planning sheet)](https://www.techscribe.co.uk/techw/documentation-project-metrics.htm)
 2. Structure and design
