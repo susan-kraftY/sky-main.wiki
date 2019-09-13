@@ -1,3 +1,3 @@
 # Product Review notes and updates
 
-Check out this page for news that affect release cycles.
+Check out this sidebar for news that affect release cycles.
