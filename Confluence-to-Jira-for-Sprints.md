@@ -1,4 +1,4 @@
-#Confluence integrate with Jira for Sprint planning
+#Confluence integrate with Jira for Sprint planning ([link](https://confluence.atlassian.com/doc/use-jira-applications-and-confluence-together-427623543.html))
 
 1. Create high-level road map that you  can drill down into Jira.
 
