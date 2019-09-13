@@ -1,6 +1,6 @@
 Welcome to the doc_examples wiki!
 
-
+![](https://drive.google.com/open?id=17TkkKabM9MHvMVMgQyTkP34LbOjyOekq)
 
 All my [past documentation examples](https://github.com/susan-kraftY/doc_examples) are uploaded to the code tab. This Wiki area is for live writing into my GitHub account.
 
