@@ -1,9 +1,9 @@
-Welcome to the doc_examples wiki!
+Welcome to the doc_examples wiki! All my [past documentation examples](https://github.com/susan-kraftY/doc_examples) are uploaded to the code tab. 
+This Wiki has my a few pieces from my own archive and advice about tech pubs. It might havbe a few notes about this GitHub account. I'm testing it for a current project at a public company.
 
 ![](https://github.com/susan-kraftY/doc_examples/blob/master/Tech%20Doc%20steps.png)
 
 
-All my [past documentation examples](https://github.com/susan-kraftY/doc_examples) are uploaded to the code tab. This Wiki area is for live writing into my GitHub account.
 
 This is a solid tech pubs 5-step rules article inspired by my experience, Planio, and Joanne Hackos.
 1. Do initial research and write a _Documentation Plan_ <br>
